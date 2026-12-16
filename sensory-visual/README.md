@@ -103,3 +103,32 @@
 ---
 
 **感應視覺設計工作室**　[線上作品](https://bearcsss.github.io/travelfood/sensory-visual/index.html) · [GitHub @bearcsss](https://github.com/bearcsss) · [bearcss@gmail.com](mailto:bearcss@gmail.com)
+
+
+
+# 王近江的職訓學習成果
+
+受訓前，我會用 HTML、CSS 製作靜態網頁，對 JavaScript 只有初步認識。受訓後，我已能串接前後端，實作商品管理功能。
+
+## 專業技能成長
+
+1. **響應式網頁設計**｜運用 Flexbox 與 Bootstrap 網格，讓版面適應手機與電腦螢幕。
+2. **JavaScript 與 jQuery**｜操作網頁元素、處理點擊事件，並驗證表單輸入。
+3. **Vue.js**｜透過待辦清單練習資料綁定，讓畫面隨資料更新。
+4. **Python 程式設計**｜運用條件判斷、迴圈與串列處理資料。
+5. **前後端串接**｜在 NEXUS ERP 專案中串接 Flask API，實作商品新增、查詢、修改與刪除。
+6. **資料庫與開放資料**｜學習 MySQL 與 SQL 基礎，並在美食網站練習讀取及呈現 JSON 資料。
+7. **Figma 與 AI 輔助設計**｜學習元件與變體操作，使用 Figma Make 生成並調整品牌網站介面。
+
+## 未來強化技能
+
+1. **JavaScript 非同步處理**｜用 Fetch API 與 async/await 取得資料，處理載入中與連線失敗的情況。
+2. **Vue.js 元件開發**｜將商品列表、搜尋欄與編輯表單拆成可重複使用的元件。
+3. **MySQL 資料庫設計**｜建立商品與分類資料表，練習主外鍵設定及跨表查詢。
+4. **Flask 後端開發**｜為商品管理系統加入登入、權限控管與後端資料驗證。
+5. **版本控制與部署**｜練習 Git 分支合併、API 測試與網站上線部署。
+
+
+
+
+
